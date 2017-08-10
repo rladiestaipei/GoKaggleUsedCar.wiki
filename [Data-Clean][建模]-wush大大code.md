@@ -1,12 +1,11 @@
 ## 感謝大家參與和昨天峰哥的說明  特別感謝wush大大每次詳細的回答 
 
 在看這份code卡關了蠻多次的，卡的幾個部分
-* dining function
+* binning function
 * 後面建模  feature hashing
 
 經過wush大大的回答和大家討論過後，終於大致看懂了！！！
 直接跟大家分享我的code  裡面有一些備註 和參考網址
-
 
 ```
 library(data.table) #fread()=read.csv()
@@ -143,3 +142,5 @@ submission$predict <- p2
 # # # readLines("submit.csv", n = 6)
 write.csv(submission, file = "try1.csv", quote = FALSE, row.names = FALSE)
 ```
+
+
